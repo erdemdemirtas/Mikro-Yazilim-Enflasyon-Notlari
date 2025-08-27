@@ -1,0 +1,60 @@
+-----------------------------------NOTLAR---------------------------------------------------
+1- parasal olmayan hesaplar için yapılır
+ bazı alt hesaplar parasal olmayan deger olup bazıları olmuyorsa hesap bazlı yapılabilir
+
+2- 98480 muh kartlarını düzenleme
+3- Sabit kıymet karından enflasyona tabi / tabi degil kontrol edilebilir 
+4- 504020 internetten dosya indir
+5- 97501 endesk girişleri burdan yapılır
+
+--------------------------------------------------------------------------------------
+
+ENFLASYON DÜZELTMESİ PARAMETRELERİ
+096195
+
+aktif olmalı
+50 milyon üzerinde 3 aylık 
+50 milyon altı yıllık
+hesaplar degişemez sadece alt hesap kullanabilir
+153.98 gibi çalışır degiştirebilir
+Yİ-ÜFE Olmalı
+689.40 amortimana dahil olmayan sabit kıymetler ( örnek arsa) 
+549.99 yatırım yapılmış ama bitmemiş yatırım takibi burdan yapılır
+2. sekme yıllık ise ilk satır yok gerisi var 
+----------------------------------------------------------------------------------------
+REAL OLMAYAN FİNANMAS MALİYETİ
+Stok ve sabitkıymetler için kredi kullanılarak alındıysa
+manuel rakam da girilebilir
+097513 den faiz oranları burdan alıyor ( genel amaçlı tablo ile güncellenebilir)
+-----------------------------------------------------------------------------------------
+STOK KARTLARI ENFLASYON DÜZELTMESİ
+stoklar için enflasyon düzenlemesi ticari tarafdan da yapılabilir (stoklar altında enflasyon düzenlemesi raporu alınır sonra dan evrak oluşturur)
+018400-018401-018402-018403
+----------------------------------------------------------------------------------------
+SABİT KIYMET ENFLASYON DÜZELTMESİ
+sabit kıymet için sadece muhasebe tarafında yapılır
+199927 den rapor alınıp kontrol edilebilir
+-----------------------------------------------------------------------------------------
+DÖNEMLERE YAYILAN HİZMET ENFLASYON DÜZELTMESİ
+199620 Amortisman muhasebeleştirme
+
+hizmet tarafında enfasyon yapılabilir
+066845 operasyonundan dan yapılır
+066836 dön. hizmet giderleştirme
+
+-------------------------------------------------
+İTHALAT MASRAFLARI ENFLASYON DÜZELTMESİ 
+189100 Den enflasyon düzenlemesi yapılır
+
+-----------------------------------------------------
+GENEL MUHASEBEDEN YAPMA
+088500  enflasyon fark fişi oluşturma  
+ 
+stok  ticariden  yapıldıysa tiksiz olucak
+dönemlere yayılan yapıldıysa tiksiz olucak
+( stokları seçip yöntem seçip yapılabilir ) sonra digerleri yapılır ayrı fiş oluşur
+alt d den detay görülebilir
+
+
+088501  fark fişini kapatma
+
